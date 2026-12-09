@@ -1,8 +1,8 @@
-Food Ordering App
+#Food Ordering App
 
 A responsive food ordering web application built using React.js and Redux Toolkit. Users can explore different food categories, search for their favorite dishes, add items to their cart, manage quantities, and calculate the total bill.
 
-Features
+##Features
 
 Browse Food Items: Explore a variety of food items.
 
@@ -20,7 +20,7 @@ Persistent Cart: Cart data is stored in Local Storage, so items remain available
 
 Responsive Design: User-friendly interface for different screen sizes.
 
-Tech Stack
+##Tech Stack
 
 Frontend: React.js
 
