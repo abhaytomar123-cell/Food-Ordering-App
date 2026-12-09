@@ -1,16 +1,39 @@
-# React + Vite
+Food Ordering App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive food ordering web application built using React.js and Redux Toolkit. Users can explore different food categories, search for their favorite dishes, add items to their cart, manage quantities, and calculate the total bill.
 
-Currently, two official plugins are available:
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Browse Food Items: Explore a variety of food items.
 
-## React Compiler
+Category Filtering: Filter food items by categories such as Breakfast, Pizza, Burger, Pasta, Soups, and Main Course.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Search Functionality: Search for food items by name.
 
-## Expanding the ESLint configuration
+Shopping Cart: Add and remove food items from the cart.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Quantity Management: Increase or decrease item quantities.
+
+Price Calculation: Automatically calculate subtotal, taxes, delivery fee, and total amount.
+
+Persistent Cart: Cart data is stored in Local Storage, so items remain available even after refreshing the page.
+
+Responsive Design: User-friendly interface for different screen sizes.
+
+Tech Stack
+
+Frontend: React.js
+
+Styling: Tailwind CSS
+
+State Management: Redux Toolkit
+
+Data Management: JavaScript
+
+Storage: Browser Local Storage
+
+Build Tool: Vite
+
+Icons: React Icons
+
+Notifications: React Toastify
