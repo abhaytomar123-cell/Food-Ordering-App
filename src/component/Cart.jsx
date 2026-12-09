@@ -13,7 +13,7 @@ const Cart = () => {
 
     let Subtotal = items.reduce((total,item)=>total+(item.qty*item.price),0);
     let Deliveryfee = 20;
-    let Taxes = Subtotal*0/5/100;
+    let Taxes = Subtotal*5/100;
     let Total = Subtotal+Deliveryfee+Taxes;
 
   return (
